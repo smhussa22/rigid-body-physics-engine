@@ -32,7 +32,7 @@ add_library(imgui STATIC
 target_include_directories(imgui PUBLIC ${imgui_SOURCE_DIR} ${imgui_SOURCE_DIR}/backends)
 target_link_libraries(imgui PUBLIC glfw d3d11 dxgi d3dcompiler)
 
-add_executable(rigid_body_physics_engine src/rigid_body_physics_engine.cc src/Window.cc src/Graphics.cc src/Buffer.cc)
+add_executable(rigid_body_physics_engine src/rigid_body_physics_engine.cc src/Window.cc src/Graphics.cc src/Buffer.cc src/ConstantBuffer.cc src/RenderShader.cc src/Camera.cc src/Gui.cc)
 target_compile_definitions(rigid_body_physics_engine PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN GLFW_INCLUDE_NONE)
 target_link_libraries(rigid_body_physics_engine PRIVATE glfw d3d11 dxgi d3dcompiler imgui)
 
